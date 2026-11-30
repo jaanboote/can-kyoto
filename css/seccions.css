@@ -105,6 +105,25 @@
   border-bottom: 1px solid var(--linia);
 }
 
+@media screen and (min-width: 700px) {
+  .seccio {
+    padding: 90px 32px;
+  }
+
+  .seccio h2 {
+    font-size: 36px;
+  }
+
+  #passos {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  #xifres {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 @media screen and (min-width: 1000px) {
   .seccio {
     padding: 110px 40px;

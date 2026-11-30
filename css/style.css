@@ -116,10 +116,16 @@ h3 {
   font-size: 12px;
 }
 
-@media screen and (min-width: 1000px) {
+@media screen and (min-width: 700px) {
   .capcalera {
     flex-direction: row;
     justify-content: space-between;
+    padding: 20px 32px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .capcalera {
     padding: 20px 40px;
   }
 

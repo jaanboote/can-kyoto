@@ -53,18 +53,38 @@
   font-size: 20px;
 }
 
+#botons-portada {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
 #barri {
   font-size: 14px;
   color: var(--gris-clar);
 }
 
-@media screen and (min-width: 1000px) {
+@media screen and (min-width: 700px) {
   #portada {
-    padding: 24px 40px;
+    padding: 24px 32px;
   }
 
   #portada .menu ul {
     justify-content: flex-end;
+  }
+
+  #cercle {
+    width: 520px;
+    height: 520px;
+    margin-top: -290px;
+    margin-left: -260px;
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  #portada {
+    padding: 24px 40px;
   }
 
   #kanji {

@@ -64,6 +64,20 @@
   font-size: 14px;
 }
 
+@media screen and (min-width: 700px) {
+  #carta {
+    padding: 48px 32px 64px;
+  }
+
+  #carta-titol h1 {
+    font-size: 42px;
+  }
+
+  #flipbook {
+    height: 80vh;
+  }
+}
+
 @media screen and (min-width: 1000px) {
   #carta {
     padding: 56px 16px 72px;

@@ -154,6 +154,17 @@ textarea {
   color: var(--vermell);
 }
 
+@media screen and (min-width: 700px) {
+  #reserva-graella {
+    padding: 40px 32px;
+  }
+
+  .torn {
+    flex: none;
+    width: 190px;
+  }
+}
+
 @media screen and (min-width: 1000px) {
   #reserva-graella {
     grid-template-columns: 1fr 50px 320px;
@@ -177,10 +188,5 @@ textarea {
 
   #info {
     grid-area: INFO;
-  }
-
-  .torn {
-    flex: none;
-    width: 190px;
   }
 }
