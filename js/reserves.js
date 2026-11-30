@@ -1,8 +1,3 @@
-const ocupades = {
-  dinar: { 2: 3, 5: 4, 9: 5 },
-  sopar: { 1: 2, 3: 4, 7: 6, 10: 3 },
-};
-
 const hores = {
   dinar: ["13:00", "13:30", "14:00", "14:30", "15:00", "15:30"],
   sopar: ["19:00", "19:30", "20:00", "20:30", "21:00", "21:30"],
@@ -78,15 +73,12 @@ function pintarMapa() {
   for (const t of mapa.querySelectorAll(".taula")) t.remove();
 
   for (const t of taules) {
-    const gent = ocupades[torn][t.num] || 0;
-
     let estat = "lliure";
-    if (gent > 0) estat = "ocupada";
-    else if (t.places < persones) estat = "petita";
+    if (t.places < persones) estat = "petita";
     if (t.num === taulaTriada) estat = "triada";
     if (ocupatPerHA) estat = "ocupada";
 
-    const boto = crearTaula("button", t, gent);
+    const boto = crearTaula("button", t, 0);
     boto.classList.add(estat);
     boto.disabled = estat === "ocupada" || estat === "petita";
     boto.addEventListener("click", () => {
