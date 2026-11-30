@@ -74,6 +74,7 @@ document.querySelector("#anar-pas2").addEventListener("click", () => {
 
 function pintarMapa() {
   const mapa = document.querySelector("#mapa");
+  if (ocupatPerHA) taulaTriada = 0;
   for (const t of mapa.querySelectorAll(".taula")) t.remove();
 
   for (const t of taules) {
@@ -83,6 +84,7 @@ function pintarMapa() {
     if (gent > 0) estat = "ocupada";
     else if (t.places < persones) estat = "petita";
     if (t.num === taulaTriada) estat = "triada";
+    if (ocupatPerHA) estat = "ocupada";
 
     const boto = crearTaula("button", t, gent);
     boto.classList.add(estat);

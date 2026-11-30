@@ -1,3 +1,5 @@
+let ocupatPerHA = false;
+
 const taules = [
   { num: 1, places: 4, x: 20.5, y: 14, amplada: 8, alcada: 17 },
   { num: 2, places: 4, x: 34, y: 14, amplada: 8, alcada: 17 },

@@ -7,10 +7,11 @@ function pintarSala() {
   let lliures = 0;
   for (const t of taules) {
     const assegudes = gent[t.num] || 0;
-    if (assegudes === 0) lliures++;
+    const ocupada = assegudes > 0 || ocupatPerHA;
+    if (!ocupada) lliures++;
 
     const div = crearTaula("div", t, assegudes);
-    div.classList.add(assegudes > 0 ? "ocupada" : "lliure");
+    div.classList.add(ocupada ? "ocupada" : "lliure");
     mapa.appendChild(div);
   }
 
